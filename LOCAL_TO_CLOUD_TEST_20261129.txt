@@ -1,0 +1,3 @@
+﻿Local to Cloud Sync Test
+Date: 2026-11-29
+Status: Created on Windows PC
